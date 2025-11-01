@@ -30,3 +30,7 @@ bin/
 .DS_Store
 
 target/
+
+# --- Custom rule for PayBridge-Core (Core Java) ---
+!src/
+.idea/
